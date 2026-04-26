@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Dental Cliniq | Multispeciality Clinic</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/logo_transparent.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cooper+Black&family=Inter:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" style="display: flex; align-items: center; gap: 0;">
+                <img src="./assets/logo_transparent.png" alt="Aurum Dental Logo" style="height: 60px; object-fit: contain; position: relative; z-index: 2;">
+                <img src="./assets/logo_text_transparent.png" alt="Aurum Dental Cliniq Text" style="height: 50px; object-fit: contain; margin-left: -25px; margin-top: 5px;">
+            </a>
+            <div class="nav-links">
+                <a href="#expertise">Our Expertise</a>
+                <a href="#specialists">Specialists</a>
+                <a href="#newsletter">Newsletters</a>
+                <a href="#testimonials">Patient Education</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <header class="hero-slider" id="home">
+        
+        <div class="hero-slide active" style="background-image: url('./assets/patient_smiles_hero_1777232020920.png');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in visible">
+                <h1 class="hero-title">Transforming Health,<br>Changing <span>Lives.</span></h1>
+                <p class="hero-subtitle">We provide comprehensive dental care for the entire family.</p>
+                <a href="#contact" class="btn-primary">Find Out More</a>
+            </div>
+        </div>
+
+        <div class="hero-slide" style="background-image: url('./assets/media__1777233660049.png');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Trusted Dental Home<br>For All <span>Ages.</span></h1>
+                <p class="hero-subtitle">"Quality and compassion creating a healthier community."</p>
+                <a href="#contact" class="btn-primary">Visit Us</a>
+            </div>
+        </div>
+
+        <div class="hero-slide" style="background-image: url('./assets/media__1777230048179.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Exceptional Care<br>For Every <span>Patient.</span></h1>
+                <p class="hero-subtitle">"Where every individual is nurtured with utmost care."</p>
+                <a href="#contact" class="btn-primary">Book Appointment</a>
+            </div>
+        </div>
+
+        <div class="hero-slide" style="background-image: url('./assets/media__1777230062436.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Monthly Patient<br><span>Newsletter.</span></h1>
+                <p class="hero-subtitle">Stay updated with our latest patient success stories and clinic news.</p>
+                <a href="#newsletter" class="btn-primary">Read Now</a>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <div class="slider-dot active" data-slide="0"></div>
+            <div class="slider-dot" data-slide="1"></div>
+            <div class="slider-dot" data-slide="2"></div>
+            <div class="slider-dot" data-slide="3"></div>
+        </div>
+
+    </header>
+
+    <!-- Vision / Quotes Section -->
+    <section class="vision section-padding fade-in" id="vision">
+        <div class="container">
+            <div class="vision-box">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p class="vision-text">
+                    "The trusted dental home for all <strong>AGES</strong>,<br>
+                    where every <strong>PATIENT</strong> is nurtured with exceptional <strong>CARE</strong>,<br>
+                    quality and compassion creating a healthier community."
+                </p>
+                <h3 class="vision-author">- The Aurum Promise</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise section-padding fade-in" id="expertise">
+        <div class="container">
+            <h2 class="section-title">The Full Set Of <span>What We Do Best</span></h2>
+            <p style="text-align:center; color:var(--text-secondary); margin-top:-3rem; margin-bottom: 2rem;">From simple cavities to complex surgeries, we're there to help every step of the way.</p>
+            <div style="width: 50px; height: 2px; background: var(--accent-blue); margin: 0 auto;"></div>
+            
+            <div class="expertise-grid">
+                <div class="expertise-item">
+                    <i class="fas fa-tooth"></i>
+                    <h4>Veneers</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="far fa-grin-beam"></i>
+                    <h4>Smile Designing</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-teeth-open"></i>
+                    <h4>Dental Implants</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-magic"></i>
+                    <h4>Bleaching</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-stethoscope"></i>
+                    <h4>General Dentistry</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-user-md"></i>
+                    <h4>Orthodontics</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-bed"></i>
+                    <h4>Sedation Dentistry</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-tooth"></i>
+                    <h4>Endodontics</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-crown"></i>
+                    <h4>Dental Crowns & Bridges</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-bolt"></i>
+                    <h4>Laser Dentistry</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-plus-square"></i>
+                    <h4>Gum Procedures</h4>
+                </div>
+                <div class="expertise-item">
+                    <i class="fas fa-child"></i>
+                    <h4>Child Dentistry</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialists Section -->
+    <section class="specialists section-padding fade-in" id="specialists">
+        <div class="container">
+            <h2 class="section-title">Highly Acclaimed <span>Team Of Dentists</span></h2>
+            
+            <div class="specialists-grid">
+                <!-- Dr. Manish -->
+                <div class="specialist-card">
+                    <div class="specialist-img-container">
+                        <img src="./assets/media__1777230178623.jpg" alt="Dr. Manish Kumar S" onerror="this.src='./assets/dr_manish_1777230479474.png'">
+                    </div>
+                    <div class="specialist-info">
+                        <h3>Dr. Manish Kumar. S</h3>
+                        <p class="specialty">Prosthodontist & Implantologist</p>
+                        <p style="color:var(--text-secondary); font-size:0.9rem;">BDS, MDS, ADS (OMFS)</p>
+                    </div>
+                </div>
+
+                <!-- Dr. Pooja (Blank placeholder) -->
+                <div class="specialist-card">
+                    <div class="specialist-img-container">
+                        <!-- Blank silhoutte placeholder -->
+                        <i class="fas fa-user placeholder-img"></i>
+                    </div>
+                    <div class="specialist-info">
+                        <h3>Dr. Pooja SRL. P.D</h3>
+                        <p class="specialty">Aesthetic Dentist</p>
+                        <p style="color:var(--text-secondary); font-size:0.9rem;">BDS, FDS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monthly Newsletter Section -->
+    <section class="newsletter section-padding fade-in" id="newsletter">
+        <div class="container">
+            <h2 class="section-title">Monthly <span>Patient Reports</span></h2>
+            <p style="text-align:center; color:var(--text-secondary); margin-top:-3rem; margin-bottom: 3rem;">Catch up on our latest patient success stories, tips, and clinic updates.</p>
+            
+            <div class="newsletter-grid">
+                <!-- Dummy Newsletter 1 -->
+                <div class="news-card">
+                    <div class="news-date">April 2026</div>
+                    <h3>Patient Transformations & Spring Care</h3>
+                    <p>This month, we successfully completed over 50 clear aligner cases. Read about our top tips for maintaining your dental health during the spring allergy season.</p>
+                    <a href="#" class="read-more">Read Full Report &rarr;</a>
+                </div>
+
+                <!-- Dummy Newsletter 2 -->
+                <div class="news-card">
+                    <div class="news-date">March 2026</div>
+                    <h3>Implant Success & Pediatric Focus</h3>
+                    <p>A look back at our pediatric dental camp where we educated over 200 children on oral hygiene, plus a spotlight on our new painless implant technology.</p>
+                    <a href="#" class="read-more">Read Full Report &rarr;</a>
+                </div>
+
+                <!-- Dummy Newsletter 3 -->
+                <div class="news-card">
+                    <div class="news-date">February 2026</div>
+                    <h3>Dental Health Awareness Month</h3>
+                    <p>Highlights from National Children's Dental Health Month. Check out the amazing recovery stories from our advanced endodontic procedures.</p>
+                    <a href="#" class="read-more">Read Full Report &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding fade-in" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Patient <span>Reviews</span></h2>
+            <div class="testimonials-grid" id="carousel">
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Proper explaination of the root cause and way they are going to treat they will explain and affordable price overall pretty good."</p>
+                    <div class="author-info">
+                        <h4>Shiva Jogi</h4>
+                        <p>Patient</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excellent treatment handling patient with excess care deeply impressed.....✌️"</p>
+                    <div class="author-info">
+                        <h4>P.JAYAPAL PRABA</h4>
+                        <p>Patient</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Nice, consoling , and excellent staff who provide a high level of patient care and comfort."</p>
+                    <div class="author-info">
+                        <h4>Poovarasan K</h4>
+                        <p>Patient</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="carousel-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer class="contact-section section-padding fade-in" id="contact">
+        <div class="container contact-container">
+            
+            <div class="contact-info">
+                <div class="footer-logo" style="display: flex; align-items: center; gap: 0; margin-bottom: 1rem;">
+                    <img src="./assets/logo_transparent.png" alt="Aurum Dental Logo" style="height: 70px; object-fit: contain; position: relative; z-index: 2;">
+                    <img src="./assets/logo_text_transparent.png" alt="Aurum Dental Cliniq Text" style="height: 55px; object-fit: contain; margin-left: -30px; margin-top: 5px;">
+                </div>
+                <p class="footer-tagline">The trusted dental home for all ages.<br>Exceptional Care. Every Time.</p>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p style="color:var(--text-secondary); font-size:0.9rem;">
+                        Flat No.2B, Ground floor, S R Green Park,<br>
+                        Block 2, Shanthi Nagar Main Road,<br>
+                        Shanthi Nagar, Ramapuram,<br>
+                        Chennai - 600089</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="far fa-clock"></i>
+                    <div>
+                        <h4>Working Hours</h4>
+                        <p style="color:var(--text-secondary); font-size:0.9rem;"><strong>MON - SAT:</strong> 5:30pm to 9:30pm</p>
+                        <p style="color:var(--text-secondary); font-size:0.9rem;"><strong>SUN:</strong> 10:30am to 8:30pm</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-actions">
+                <h3>Get in Touch</h3>
+                <a href="tel:+917598155780" class="contact-btn"><i class="fas fa-phone-alt"></i> +91 7598155780</a>
+                <a href="tel:+919962129701" class="contact-btn"><i class="fas fa-phone-alt"></i> +91 9962129701</a>
+                <a href="mailto:aurumdentalcliniq@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Email Us</a>
+                <a href="https://instagram.com/aurum_dental_cliniq" target="_blank" class="contact-btn"><i class="fab fa-instagram"></i> @aurum_dental_cliniq</a>
+            </div>
+
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aurum Dental Cliniq. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
