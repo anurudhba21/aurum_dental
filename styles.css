@@ -747,6 +747,7 @@ a {
     
     .hero-slide {
         padding-top: 100px;
+        background-position: 80% center !important; /* Shift right to show the doctor */
     }
 
     .hero-title {
@@ -760,7 +761,8 @@ a {
     }
 
     .hero-overlay {
-        background: linear-gradient(to bottom, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.95) 100%);
+        /* Make the bottom highly transparent so the hero image is completely visible on mobile */
+        background: linear-gradient(to bottom, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.3) 55%, rgba(255,255,255,0.0) 100%);
     }
 
     .vision-box {
